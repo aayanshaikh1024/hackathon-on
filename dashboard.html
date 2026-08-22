@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mess Food Saver | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <h1>Mess Food Saver</h1>
+        <a href="index.html" class="logout-btn">Logout</a>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="dashboard-container">
+
+        <header class="dashboard-header">
+            <h2>Welcome back, Student!</h2>
+            <p id="currentTime" class="time-display">Current Time: --:--</p>
+        </header>
+
+        <!-- The Action Card -->
+        <section class="meal-card">
+            <h3 id="mealQuestion">Will you be eating Dinner today?</h3>
+            <p class="deadline-text">Please respond by 4:00 PM</p>
+
+            <div class="action-buttons">
+                <button id="btnYes" class="submit-btn btn-yes">Yes, I'll be there</button>
+                <button id="btnNo" class="submit-btn btn-no">No, skip my meal</button>
+            </div>
+
+            <p id="statusMessage" class="status-message"></p>
+        </section>
+
+        <!-- History Section -->
+        <section class="history-section">
+            <h3>Recent Activity</h3>
+            <ul id="historyList" class="history-list">
+                <!-- We will add new history items here using JavaScript -->
+                <li>Aug 20: Ate Lunch</li>
+                <li>Aug 20: Skipped Breakfast</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Link to our new Dashboard logic file -->
+    <script src="dashboard.js"></script>
+</body>
+
+</html>

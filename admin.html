@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mess Manager | Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body admin-bg">
+
+    <nav class="navbar admin-navbar">
+        <h1>Mess Manager Portal</h1>
+        <a href="index.html" class="logout-btn">Logout</a>
+    </nav>
+
+    <main class="dashboard-container admin-container">
+        <header class="dashboard-header">
+            <h2>Today's Overview: Dinner</h2>
+            <p id="adminDate" class="time-display">Loading date...</p>
+        </header>
+
+        <section class="stat-grid">
+            <div class="stat-card">
+                <h3>Total Expected</h3>
+                <p class="stat-number text-blue">450</p>
+                <p class="stat-label">Students Eating</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Canceled</h3>
+                <!-- WE ADDED THE ID RIGHT HERE -->
+                <p id="canceledCount" class="stat-number text-red">50</p>
+                <p class="stat-label">Students Skipped</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Food Saved</h3>
+                <p class="stat-number text-green">15 kg</p>
+                <p class="stat-label">Raw Material Prevented from Waste</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Cost Saved</h3>
+                <p class="stat-number text-green">₹ 2,500</p>
+                <p class="stat-label">Estimated Daily Savings</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>
